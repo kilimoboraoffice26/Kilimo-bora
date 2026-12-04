@@ -1,0 +1,20 @@
+KILIMO BORA PWA — MAELEKEZO
+
+YALIYOMO
+- index.html: mfumo wa Kilimo Bora
+- manifest.webmanifest: jina na alama ya app
+- service-worker.js: huhifadhi faili muhimu ili app ifunguke bila intaneti
+- icons/icon.svg: alama ya app
+
+KUSAKINISHA
+1. Fungua anwani ya tovuti kwenye Chrome ya Android au Edge/Chrome ya Windows.
+2. Android: menyu ya browser > Install app au Add to Home screen.
+3. Windows: alama ya Install kwenye address bar au menyu > Install this site as an app.
+4. Fungua app ikiwa na intaneti angalau mara moja ili faili za offline zihifadhiwe.
+
+TAARIFA NA USALAMA
+- Taarifa huhifadhiwa kwenye browser ya kifaa husika (localStorage).
+- Simu na kompyuta hazisawazishi taarifa. Kila kifaa kina taarifa zake.
+- Tumia Backup ndani ya Mipangilio mara kwa mara.
+- Login ya awali: admin / 1234. Badilisha nenosiri mara tu unapoingia.
+- Nenosiri linahifadhiwa kwenye kifaa; si mfumo wa usalama wa kiwango cha seva.
