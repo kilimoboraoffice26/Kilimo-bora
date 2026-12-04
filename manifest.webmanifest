@@ -9,8 +9,5 @@
   "display":"standalone",
   "orientation":"any",
   "background_color":"#f2f6f2",
-  "theme_color":"#145c35",
-  "icons":[
-    {"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
-  ]
+  "theme_color":"#145c35"
 }
