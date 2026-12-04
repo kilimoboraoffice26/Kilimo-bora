@@ -1,0 +1,16 @@
+{
+  "id":"./",
+  "name":"KILIMO BORA AGROVET",
+  "short_name":"KILIMO BORA",
+  "description":"Mfumo wa mauzo, manunuzi, stoo, madeni na ripoti za Kilimo Bora",
+  "lang":"sw-TZ",
+  "start_url":"./index.html",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"any",
+  "background_color":"#f2f6f2",
+  "theme_color":"#145c35",
+  "icons":[
+    {"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}
